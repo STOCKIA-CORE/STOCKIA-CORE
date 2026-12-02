@@ -213,7 +213,89 @@
 
 </section>
 
-<section class="panel" id="ia">
+<section class="panel" id="inventario">
+
+  <h2>📦 Gestión de inventario</h2>
+
+  <p>Registro y control de productos.</p>
+
+  <form id="productForm" class="product-form">
+
+    <label>Nombre del producto</label>
+
+    <input id="productName" type="text" required
+
+      placeholder="Ej. Producto A">
+
+    <label>Código SKU</label>
+
+    <input id="productSku" type="text"
+
+      placeholder="Ej. SKU-001">
+
+    <label>Precio de compra (CLP)</label>
+
+    <input id="productCost" type="number" min="0"
+
+      required placeholder="0">
+
+    <label>Precio de venta (CLP)</label>
+
+    <input id="productPrice" type="number" min="0"
+
+      required placeholder="0">
+
+    <label>Cantidad disponible</label>
+
+    <input id="productStock" type="number" min="0"
+
+      required placeholder="0">
+
+    <button type="submit">Agregar producto</button>
+
+  </form>
+
+  <h3>Productos registrados</h3>
+
+  <div class="table-container">
+
+    <table>
+
+      <thead>
+
+        <tr>
+
+          <th>Producto</th>
+
+          <th>SKU</th>
+
+          <th>Compra</th>
+
+          <th>Venta</th>
+
+          <th>Stock</th>
+
+          <th>Ganancia</th>
+
+        </tr>
+
+      </thead>
+
+      <tbody id="productList">
+
+        <tr>
+
+          <td colspan="6">No hay productos registrados.</td>
+
+        </tr>
+
+      </tbody>
+
+    </table>
+
+  </div>
+
+</section>
 
   <h2>🤖 Inteligencia artificial</h2>
 
