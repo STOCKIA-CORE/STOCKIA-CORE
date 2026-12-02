@@ -1,19 +1,19 @@
 
 const STOCKIA = {
   nombre: "STOCKIA CORE",
-  version: "1.0.0",
+  version: "1.1.0",
   moneda: "CLP",
 
   modulos: [
-    "Inventario",
-    "Ventas",
-    "Compras",
-    "Finanzas",
-    "CRM",
-    "Recursos Humanos",
-    "Inteligencia Empresarial",
-    "Automatización",
-    "Inteligencia Artificial"
+    { nombre: "Inventario", icono: "📦", id: "inventario" },
+    { nombre: "Ventas", icono: "🛒", id: "ventas" },
+    { nombre: "Compras", icono: "🧾", id: "compras" },
+    { nombre: "Finanzas", icono: "💰", id: "finanzas" },
+    { nombre: "CRM", icono: "👥", id: "crm" },
+    { nombre: "Recursos Humanos", icono: "👔", id: "rrhh" },
+    { nombre: "Inteligencia Empresarial", icono: "📊", id: "inteligencia" },
+    { nombre: "Automatización", icono: "⚙️", id: "automatizacion" },
+    { nombre: "Inteligencia Artificial", icono: "🤖", id: "ia" }
   ],
 
   iniciar() {
@@ -22,18 +22,27 @@ const STOCKIA = {
     const boton = document.getElementById("startButton");
 
     if (contenedor) {
-      contenedor.innerHTML = "";
+      contenedor.innerHTML = "<h2>Módulos empresariales</h2>";
+
+      const rejilla = document.createElement("div");
+      rejilla.className = "modules-grid";
 
       this.modulos.forEach(modulo => {
-        const elemento = document.createElement("div");
-        elemento.className = "card";
-        elemento.textContent = modulo;
-        contenedor.appendChild(elemento);
+        const tarjeta = document.createElement("a");
+        tarjeta.className = "module-card";
+        tarjeta.href = "#" + modulo.id;
+        tarjeta.innerHTML =
+          "<span>" + modulo.icono + "</span>" +
+          "<strong>" + modulo.nombre + "</strong>";
+
+        rejilla.appendChild(tarjeta);
       });
+
+      contenedor.appendChild(rejilla);
     }
 
     if (estado) {
-      estado.textContent = "STOCKIA CORE está listo.";
+      estado.textContent = "STOCKIA CORE está funcionando.";
     }
 
     if (boton) {
@@ -42,7 +51,7 @@ const STOCKIA = {
       });
     }
 
-    console.log(this.nombre + " iniciado");
+    console.log(this.nombre + " versión " + this.version);
   }
 };
 
