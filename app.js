@@ -3,6 +3,7 @@ const STOCKIA = {
   nombre: "STOCKIA CORE",
   version: "1.0.0",
   moneda: "CLP",
+
   modulos: [
     "Inventario",
     "Ventas",
@@ -16,10 +17,35 @@ const STOCKIA = {
   ],
 
   iniciar() {
-    console.log("STOCKIA CORE iniciado");
-    console.log("Versión:", this.version);
-    console.log("Módulos:", this.modulos);
+    const contenedor = document.getElementById("modulos");
+    const estado = document.getElementById("status");
+    const boton = document.getElementById("startButton");
+
+    if (contenedor) {
+      contenedor.innerHTML = "";
+
+      this.modulos.forEach(modulo => {
+        const elemento = document.createElement("div");
+        elemento.className = "card";
+        elemento.textContent = modulo;
+        contenedor.appendChild(elemento);
+      });
+    }
+
+    if (estado) {
+      estado.textContent = "STOCKIA CORE está listo.";
+    }
+
+    if (boton) {
+      boton.addEventListener("click", () => {
+        estado.textContent = "Sistema iniciado correctamente.";
+      });
+    }
+
+    console.log(this.nombre + " iniciado");
   }
 };
 
-STOCKIA.iniciar();
+document.addEventListener("DOMContentLoaded", () => {
+  STOCKIA.iniciar();
+});
