@@ -1,16 +1,24 @@
-## Hi there 👋
 
-<!--
-**STOCKIA-CORE/STOCKIA-CORE** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# STOCKIA CORE
 
-Here are some ideas to get you started:
+Plataforma empresarial inteligente y modular.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Objetivo
+Construir un sistema universal de gestión empresarial.
+
+## Módulos principales
+- Inventario
+- Ventas
+- Compras
+- Finanzas
+- CRM
+- Recursos Humanos
+- Inteligencia empresarial
+- Automatización
+- Inteligencia Artificial
+
+## Plataforma
+Web y móvil.
+
+## Moneda inicial
+CLP - Peso chileno.
