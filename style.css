@@ -239,3 +239,47 @@ footer {
     font-size: 10px;
   }
 }
+
+.product-form {
+  display: grid;
+  gap: 10px;
+  max-width: 550px;
+  margin: 20px 0;
+}
+
+.product-form label {
+  font-weight: bold;
+  font-size: 13px;
+}
+
+.product-form input {
+  padding: 13px;
+  border: 1px solid #d9e4dc;
+  border-radius: 8px;
+  font-size: 15px;
+  width: 100%;
+}
+
+.table-container {
+  overflow-x: auto;
+  width: 100%;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  font-size: 13px;
+}
+
+th, td {
+  padding: 12px;
+  border-bottom: 1px solid #e4f0e9;
+  text-align: left;
+  white-space: nowrap;
+}
+
+th {
+  background: #e4f0e9;
+  color: #123d32;
+}
