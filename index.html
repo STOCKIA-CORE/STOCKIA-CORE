@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="theme-color" content="#123d32">
+
+  <title>STOCKIA CORE</title>
+
+  <style>
+
+    * { box-sizing: border-box; }
+
+    body {
+
+      margin: 0;
+
+      font-family: Arial, sans-serif;
+
+      background: #f3f7f4;
+
+      color: #183c32;
+
+    }
+
+    header {
+
+      background: #123d32;
+
+      color: white;
+
+      padding: 25px 20px;
+
+    }
+
+    header h1 { margin: 0; }
+
+    main { padding: 20px; }
+
+    .card {
+
+      background: white;
+
+      padding: 20px;
+
+      margin: 14px 0;
+
+      border-radius: 14px;
+
+      box-shadow: 0 3px 12px #0000000d;
+
+    }
+
+    .card h2 { margin-top: 0; }
+
+    button {
+
+      background: #176b50;
+
+      color: white;
+
+      border: 0;
+
+      border-radius: 9px;
+
+      padding: 12px 18px;
+
+      font-size: 16px;
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <header>
+
+    <h1>STOCKIA</h1>
+
+    <p>CORE · Gestión empresarial inteligente</p>
+
+  </header>
+
+  <main>
+
+    <div class="card">
+
+      <h2>Bienvenida a STOCKIA</h2>
+
+      <p>Tu plataforma universal de gestión empresarial.</p>
+
+    </div>
+
+    <div class="card">
+
+      <h2>Panel principal</h2>
+
+      <p>Controla tus operaciones desde un solo lugar.</p>
+
+    </div>
+
+    <div class="card">
+
+      <h2>Módulos</h2>
+
+      <p>Inventario · Ventas · Compras · Finanzas · CRM</p>
+
+    </div>
+
+    <div class="card">
+
+      <h2>Estado del sistema</h2>
+
+      <p id="status">STOCKIA CORE está funcionando.</p>
+
+      <button onclick="document.getElementById('status').textContent='Sistema iniciado correctamente.'">
+
+        Iniciar sistema
+
+      </button>
+
+    </div>
+
+  </main>
+
+</body>
+
+</html>
