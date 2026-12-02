@@ -12,123 +12,163 @@
 
   <title>STOCKIA CORE</title>
 
-  <style>
+  <link rel="stylesheet" href="style.css">
 
-    * { box-sizing: border-box; }
-
-    body {
-
-      margin: 0;
-
-      font-family: Arial, sans-serif;
-
-      background: #f3f7f4;
-
-      color: #183c32;
-
-    }
-
-    header {
-
-      background: #123d32;
-
-      color: white;
-
-      padding: 25px 20px;
-
-    }
-
-    header h1 { margin: 0; }
-
-    main { padding: 20px; }
-
-    .card {
-
-      background: white;
-
-      padding: 20px;
-
-      margin: 14px 0;
-
-      border-radius: 14px;
-
-      box-shadow: 0 3px 12px #0000000d;
-
-    }
-
-    .card h2 { margin-top: 0; }
-
-    button {
-
-      background: #176b50;
-
-      color: white;
-
-      border: 0;
-
-      border-radius: 9px;
-
-      padding: 12px 18px;
-
-      font-size: 16px;
-
-    }
-
-  </style>
+  <script src="app.js" defer></script>
 
 </head>
 
 <body>
 
-  <header>
+  <header class="topbar">
 
-    <h1>STOCKIA</h1>
+    <div>
 
-    <p>CORE · Gestión empresarial inteligente</p>
+      <h1>STOCKIA</h1>
+
+      <p>CORE · Enterprise Management</p>
+
+    </div>
+
+    <span class="system-badge">Sistema activo</span>
 
   </header>
 
-  <main>
+  <div class="app-layout">
 
-    <div class="card">
+    <aside class="sidebar">
 
-      <h2>Bienvenida a STOCKIA</h2>
+      <h3>MENÚ PRINCIPAL</h3>
 
-      <p>Tu plataforma universal de gestión empresarial.</p>
+      <nav>
 
-    </div>
+        <a href="#inicio">⌂ Inicio</a>
 
-    <div class="card">
+        <a href="#modulos">▦ Módulos</a>
 
-      <h2>Panel principal</h2>
+        <a href="#inventario">▤ Inventario</a>
 
-      <p>Controla tus operaciones desde un solo lugar.</p>
+        <a href="#ventas">↗ Ventas</a>
 
-    </div>
+        <a href="#finanzas">＄ Finanzas</a>
 
-    <div class="card">
+        <a href="#configuracion">⚙ Configuración</a>
 
-      <h2>Módulos</h2>
+      </nav>
 
-      <p>Inventario · Ventas · Compras · Finanzas · CRM</p>
+    </aside>
 
-    </div>
+    <main id="inicio">
 
-    <div class="card">
+      <section class="welcome">
 
-      <h2>Estado del sistema</h2>
+        <p>PLATAFORMA EMPRESARIAL</p>
 
-      <p id="status">STOCKIA CORE está funcionando.</p>
+        <h2>Bienvenida a STOCKIA</h2>
 
-      <button onclick="document.getElementById('status').textContent='Sistema iniciado correctamente.'">
+        <p>Administra y controla tu empresa desde un solo lugar.</p>
 
-        Iniciar sistema
+      </section>
 
-      </button>
+      <h2>Resumen general</h2>
 
-    </div>
+      <section class="stats">
 
-  </main>
+        <article class="stat-card">
+
+          <span>Productos</span>
+
+          <strong>0</strong>
+
+          <small>Productos registrados</small>
+
+        </article>
+
+        <article class="stat-card">
+
+          <span>Ventas</span>
+
+          <strong>$0</strong>
+
+          <small>Ventas registradas</small>
+
+        </article>
+
+        <article class="stat-card">
+
+          <span>Compras</span>
+
+          <strong>$0</strong>
+
+          <small>Compras registradas</small>
+
+        </article>
+
+        <article class="stat-card">
+
+          <span>Inventario</span>
+
+          <strong>0</strong>
+
+          <small>Unidades registradas</small>
+
+        </article>
+
+      </section>
+
+      <section class="panel" id="modulos">
+
+        <h2>Módulos empresariales</h2>
+
+        <p>Cargando módulos...</p>
+
+      </section>
+
+      <section class="panel" id="inventario">
+
+        <h2>Inventario</h2>
+
+        <p>Próximamente: productos, existencias y bodegas.</p>
+
+      </section>
+
+      <section class="panel" id="ventas">
+
+        <h2>Ventas</h2>
+
+        <p>Próximamente: gestión de ventas y clientes.</p>
+
+      </section>
+
+      <section class="panel" id="finanzas">
+
+        <h2>Finanzas</h2>
+
+        <p>Próximamente: ingresos, gastos y resultados.</p>
+
+      </section>
+
+      <section class="panel" id="configuracion">
+
+        <h2>Configuración</h2>
+
+        <p>Moneda: CLP · Peso chileno</p>
+
+        <p id="status">Preparando sistema...</p>
+
+        <button id="startButton">Comprobar sistema</button>
+
+      </section>
+
+      <footer>
+
+        STOCKIA CORE · Versión 1.0.0
+
+      </footer>
+
+    </main>
+
+  </div>
 
 </body>
 
